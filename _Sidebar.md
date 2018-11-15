@@ -10,4 +10,4 @@
 
 [Debugging your Request](Checking-requests-log)
 
-[Main Configurations](Root_configurations.md)
+[Main Configurations](Root_configurations)
