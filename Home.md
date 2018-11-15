@@ -1,5 +1,18 @@
-Welcome to the uaiMockServer wiki!
+# Welcome to the uaiMockServer wiki
 
-Here you will find all the documentation for this project. 
+Here you will find all the documentation for this project.
 
-You can find the latest executable jar here: https://github.com/uaihebert/uaiMockServer/tree/master/dist
+## What is this project about
+
+Imagine that you need to call another server, but the endpoint is not available yet. Or you are writing tests but you do not want to integrate with a real server.
+
+You can just use uaiMockServer to quickly create an endpoint to receive and return what you need.
+
+## Here is what you will find in this wiki
+
+* [Home](Home)
+* [Running as StandAlone Server](How-to-run-it)
+* [Using on Java Tests](Embedded-test-server)
+* [Configuring Routes](Creating-first-request)
+* [Debugging your Request](Checking-requests-log)
+* [Main Configurations](Root_configurations.md)
