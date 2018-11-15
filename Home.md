@@ -15,4 +15,4 @@ You can just use uaiMockServer to quickly create an endpoint to receive and retu
 * [Using on Java Tests](Embedded-test-server)
 * [Configuring Routes](Creating-first-request)
 * [Debugging your Request](Checking-requests-log)
-* [Main Configurations](Root_configurations)
+* [Main Configurations](Root-configurations)
