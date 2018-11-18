@@ -8,6 +8,8 @@ Imagine that you need to call another server, but the endpoint is not available 
 
 You can just use uaiMockServer to quickly create an endpoint to receive and return what you need.
 
+You only need Java 6 or any version greater than that to run this project.
+
 ## Here is what you will find in this wiki
 
 * [Home](Home)
