@@ -16,3 +16,4 @@ You can just use uaiMockServer to quickly create an endpoint to receive and retu
 * [Configuring Routes](Creating-first-request)
 * [Debugging your Request](Checking-requests-log)
 * [Main Configurations](Root-configurations)
+* [Validating the Request Body](Body-request-validators)

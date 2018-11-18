@@ -38,7 +38,7 @@ About this image:
 * Descriptions is a free text are that you can input any observations about the request
 * Content Type. This is what Content-Type should the server expect. This is a very important configuration because you could create two routes with the same Path but different ContentType.
 * Hold the Request in Milli is useful if you to test a timeout or slow response
-* If you want the request body to be required, mandatory, just the check the last check box on this section.
+* If you want the request body to be required, mandatory, just the check the last check box on this section. ([Click here to see more about body validation](Body-request-validators))
 
 ### Header List and Query Param list
 
